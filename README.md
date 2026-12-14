@@ -1,46 +1,39 @@
-# Md Jeeshan Abrar
-### Finance | Valuation | Business Analytics
+![Md Jeeshan Abrar • Finance and Business Analytics](portfolio-header.svg)
 
-MBA graduate in Business Economics with a dual focus in **Finance and Analytics**. Interested in financial analysis, valuation, investment research, commercial analytics and data-led decision support.
+[LinkedIn](https://www.linkedin.com/in/mdjeeshanabrar/) · [Financial models](https://github.com/mdjees/Financial-Models) · [Python, SQL & Power BI](https://github.com/mdjees/Python-Projects) · [Machine learning](https://github.com/mdjees/MachineLearning)
 
-I use financial modelling and analytical tools to turn business and financial data into structured insights, with a focus on clear assumptions, reproducible analysis and practical interpretation.
+I’m Jeeshan, an MBA graduate from the Department of Business Economics, University of Delhi. I work with financial statements, transaction records and market data. I use Excel, Python, SQL, Power BI and Stata to test assumptions and explain what drives a result.
 
-## Core skills
-- **Finance:** Financial statement analysis, company research, DCF fundamentals, valuation, financial ratios and investment analysis
-- **Analytics:** Excel, SQL, Power BI, DAX, Python and Stata
-- **Business:** KPI analysis, market research, dashboard reporting and insight communication
+## Three questions from my work
 
-## Featured projects
+**How did gross profit beat plan when revenue missed?**  
+[Backblaze FP&A](https://github.com/mdjees/Financial-Models/tree/main/fp-and-a/backblaze/) · FY25 gross profit came in $6.60m above my scenario budget. The [earnings note](https://github.com/mdjees/Financial-Models/tree/main/equity-research/backblaze/) examines why retention still deserves attention.
 
-| Project | Focus | Tools |
-|---|---|---|
-| [Trent Limited — DCF Model Review](https://github.com/mdjees/Financial-Models/blob/main/Trent-DCF-Model-Review.md) | FCFF valuation structure, WACC, terminal value and model-quality review | Excel, Financial Modelling |
-| [E-commerce Revenue & Customer Analytics](https://github.com/mdjees/Python-Projects/tree/main/SQL-Projects/Ecommerce-Analytics) | Revenue, product contribution, repeat customers, historical customer revenue and delivery KPIs | MySQL, Excel |
-| [Netflix Content Analysis](https://github.com/mdjees/Python-Projects/tree/main/SQL-Projects/Netflix-Content-Analysis) | Catalogue profiling, content mix, genres, countries and release trends | PostgreSQL |
-| [D2C Skincare Analytics Dashboard](https://github.com/mdjees/Python-Projects/tree/main/PowerBI-Projects/D2C-Skincare-Analytics) | Executive KPIs, customer acquisition, product performance and returns quality | Power BI |
-| [Interest Rates & European House Prices](https://github.com/mdjees/Python-Projects/tree/main/Research-Projects/Interest-Rates-and-European-House-Prices) | Cross-country panel research, fixed effects, IV approach, regime shifts and heterogeneity | Econometrics, Stata / Python |
-| [Zepto Inventory & Pricing Analysis](https://github.com/mdjees/Python-Projects/tree/main/SQL-Projects/Zepto-Inventory-Analysis) | Data cleaning, stock availability, discounting and estimated inventory value | PostgreSQL |
+**Can two systems agree on row counts and disagree on cash?**  
+[Retail reconciliation](https://github.com/mdjees/Financial-Models/tree/main/business-operations/retail-close/) · In a synthetic close, a duplicate and a missing entry cancel out in the count. Python and SQL trace the remaining £3.87 difference.
 
-## Experience
-- **Finance Research Analyst Intern — Gravitas Masters** | Fundamental and technical analysis; company research and equity reports.
-- **AI & ML Intern — Edunet Foundation (AICTE & IBM SkillsBuild)** | Applied data preparation, feature selection and regression/classification workflows.
+**Which bond drives the most risk?**  
+[Fixed income portfolio](https://github.com/mdjees/Financial-Models/tree/main/fixed-income/portfolio-risk/) · In a three-bond model, one holding accounts for 34% of value and 50% of sensitivity to a one-basis-point rate move.
 
-## Education
-- **MBA, Business Economics — University of Delhi** | 2024–2026
-- **BBA — Aliah University** | 2021–2024
+## Explore by role
 
-## How I approach projects
-- Define the business or financial question before selecting a metric.
-- Keep assumptions, calculations and data limitations visible.
-- Validate outputs and avoid overstating what a model can establish.
-- Translate analysis into concise findings and decision-relevant takeaways.
+| Area | What to explore |
+|:---|:---|
+| [FP&A](https://github.com/mdjees/Financial-Models/tree/main/fp-and-a/) | Revenue, margin and budget variance |
+| [Equity Research](https://github.com/mdjees/Financial-Models/tree/main/equity-research/) | Backblaze earnings and Trent DCF review |
+| [Financial Analysis](https://github.com/mdjees/Financial-Models/tree/main/financial-analysis/) | Receivables, collections and vendor balances |
+| [Finance Research](https://github.com/mdjees/Financial-Models/tree/main/finance-research/) | Fund benchmarks and European housing prices |
+| [Finance & Valuation](https://github.com/mdjees/Financial-Models/tree/main/finance/) | Buyout returns and credit risk |
+| [Business Operations](https://github.com/mdjees/Financial-Models/tree/main/business-operations/) | Three-way matching, payments and data quality |
+| [Business Analysis](https://github.com/mdjees/Financial-Models/tree/main/business-analysis/) | India EV share, surveys and customer analytics |
+| [Fund Operations](https://github.com/mdjees/Financial-Models/tree/main/fund-operations/) | Subscriptions, redemptions and settlement breaks |
+| [Fixed Income](https://github.com/mdjees/Financial-Models/tree/main/fixed-income/) | Bond valuation, DV01 and dealer marks |
+| [Derivatives](https://github.com/mdjees/Financial-Models/tree/main/derivatives/) | Strategy payoffs, pricing and Greeks |
 
-## Explore my repositories
-- [Financial Models](https://github.com/mdjees/Financial-Models)
-- [Python & SQL Projects](https://github.com/mdjees/Python-Projects)
-- [Machine Learning](https://github.com/mdjees/MachineLearning)
-- [Equity Research Agent](https://github.com/mdjees/equity-research-agent)
+## Background
 
----
+- **Gravitas Masters · Finance Research Analyst Intern** — Company research, equity reports and fundamental and technical analysis.
+- **Edunet Foundation · AI & ML Intern** — Data preparation, feature selection, regression and classification through AICTE and IBM SkillsBuild.
+- **Education** — MBA, University of Delhi (2026) · BBA, Aliah University (2024).
 
-*All projects are presented for educational and portfolio purposes. Valuation work is not investment advice; analytical findings should be interpreted in light of the documented data and model limitations.*
+[Equity research agent](https://github.com/mdjees/equity-research-agent) is an early design with implementation pending. The [Trent DCF review](https://github.com/mdjees/Financial-Models/blob/main/Trent-DCF-Model-Review.md) documents outstanding model issues.
