@@ -1,5 +1,7 @@
 ![Md Jeeshan Abrar • Finance and Business Analytics](portfolio-header.svg)
 
+[Interactive portfolio](https://jeeshan-finance.regalbiscuit32.chatgpt.site) · [Research index](https://github.com/mdjees/Financial-Models/blob/main/Research-index.md)
+
 [LinkedIn](https://www.linkedin.com/in/mdjeeshanabrar/) · [Financial models](https://github.com/mdjees/Financial-Models) · [Python, SQL & Power BI](https://github.com/mdjees/Python-Projects) · [Machine learning](https://github.com/mdjees/MachineLearning)
 
 I’m Jeeshan, an MBA graduate from the Department of Business Economics, University of Delhi. I work with financial statements, transaction records and market data. I use Excel, Python, SQL, Power BI and Stata to test assumptions and explain what drives a result.
