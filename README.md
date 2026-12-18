@@ -6,6 +6,14 @@
 
 I’m Jeeshan, an MBA graduate from the Department of Business Economics, University of Delhi. I work with financial statements, transaction records and market data. I use Excel, Python, SQL, Power BI and Stata to test assumptions and explain what drives a result.
 
+## [12 applied studies](https://github.com/mdjees/Financial-Models/tree/main/applied)
+
+I use small, traceable datasets to test a business decision. Each study includes source links, a spreadsheet walkthrough and a Python script.
+
+- **Financial analysis** · [Why V-Mart’s 24-day inventory improvement freed only eight days in the cash cycle](https://github.com/mdjees/Financial-Models/tree/main/applied/02-working-capital)
+- **Data analysis** · [Why adding price made an ice cream demand forecast worse](https://github.com/mdjees/Financial-Models/tree/main/applied/10-pricing)
+- **Industry research** · [How Blinkit and Instamart compare per order](https://github.com/mdjees/Financial-Models/tree/main/applied/05-industry)
+
 ## Three questions from my work
 
 **How did gross profit beat plan when revenue missed?**  
