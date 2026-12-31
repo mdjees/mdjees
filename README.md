@@ -40,7 +40,7 @@ I turn financial statements, market data and operational records into clear, dec
 - **MBA, Finance & Analytics** — Department of Business Economics, University of Delhi (2026)
 - **BBA** — Aliah University (2024)
 - **Finance Research Analyst Intern** — Gravitas Masters: listed-company research, financial ratios and technical analysis
-- **AI & ML Intern** — Edunet Foundation (AICTE / IBM SkillsBuild): employee salary prediction using regression
+- **AI & ML Intern** — Edunet Foundation (AICTE / IBM SkillsBuild): data preprocessing, predictive modelling and model evaluation
 - **Senior Coordinator** — Entrepreneurship Cell, DBE: newsletter, articles and junior team coordination
 
 ## Research interests
